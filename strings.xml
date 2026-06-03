@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CineChat Quiz</string>
+    <string name="welcome">Bienvenido a CineChat Quiz</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="email">Email</string>
+    <string name="password">Contraseña</string>
+    <string name="username">Usuario</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+    <string name="already_have_account">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="dont_have_account">¿No tienes cuenta? Regístrate</string>
+    <string name="create_room">+ Crear Sala</string>
+    <string name="logout">Salir</string>
+    <string name="send">Enviar</string>
+    <string name="write_message">Escribe un mensaje...</string>
+    <string name="room_name">Nombre de la sala</string>
+    <string name="room_description">Descripción (opcional)</string>
+    <string name="create">Crear</string>
+    <string name="cancel">Cancelar</string>
+    <string name="members">miembros</string>
+    <string name="complete_fields">Completa todos los campos</string>
+    <string name="passwords_not_match">Las contraseñas no coinciden</string>
+    <string name="password_length">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="registration_successful">Registro exitoso</string>
+    <string name="invalid_credentials">Credenciales inválidas</string>
+    <string name="welcome_user">Bienvenido</string>
+    <string name="room_created">Sala creada</string>
+    <string name="room_name_required">El nombre es requerido</string>
+    <string name="error">Error:</string>
+    <string name="quiz">Quiz de Películas</string>
+    <string name="correct">¡Correcto!</string>
+    <string name="incorrect">Respuesta incorrecta</string>
+    <string name="watch_trailer">Ver tráiler</string>
+    <string name="close">Cerrar</string>
+    <string name="congratulations">Felicidades, aquí está el tráiler de</string>
+</resources>
